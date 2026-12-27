@@ -5,6 +5,7 @@ MIN_LEN = 9
 MAX_LEN = MIN_LEN + 4
 
 def parking_free(house):
+    """ parking_free for parse house @inpute:house(number) 156 """
     if house <= FREE_HOUSE:
         return 0
     fee = RATE * (house - FREE_HOUSE)
@@ -13,6 +14,7 @@ def parking_free(house):
     return fee
 
 def is_valid_code(code):
+    """ is_valid_code for verify code @inpute:code(number) 156 """
     if len(code) < MIN_LEN:
         return False
     if len(code) > MAX_LEN:
